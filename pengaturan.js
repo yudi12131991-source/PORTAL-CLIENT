@@ -8,5 +8,5 @@ const CONFIG_APP = {
     namaVendor: "JON PHOTOGRAPHY",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo"
+    googleApiKey: "AIzaSyDfDbib1nyhslJns6MKBN3HWsH2zFDjIgo"
 };
