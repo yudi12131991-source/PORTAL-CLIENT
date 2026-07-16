@@ -8,6 +8,6 @@ const CONFIG_APP = {
     namaVendor: "Portal Client",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo",
-    whatsappAdmin: "62821000000000" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
+    googleApiKey: "AIzaSyDfDbib1nyhslJns6MKBN3HWsH2zFDjIgo",
+    whatsappAdmin: "6285266185689" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
 };
